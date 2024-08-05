@@ -7,3 +7,7 @@ For this project, here are some of the relevant AWS services that we'd need to c
 * AWS Config: we'd explore how Config works in conjunction with Lambda to provide compliance checks and (automatically) remediate resources that don't meet compliance.
 * Amazon GuardDuty: as an important security tool within the AWS environment, GuardDuty would help do things like trigger Lambda functions to provide automated responses to detected threats.
 ## Relevant Resources/References
+* https://catalog.workshops.aws/security/en-US (provides help with understanding GuardDuty and other security/threat-detection services)
+* https://docs.aws.amazon.com/lambda/latest/dg/lambda-security.html (insight on how to use Lambda for security)
+* https://medium.com/@cloud_tips/security-automation-in-aws-22e45aa8aa56 (external article detailing use of AWS Lambda for security)
+* https://docs.aws.amazon.com/whitepapers/latest/aws-security-incident-response-guide/automation-1.html (homepage that leads to additional info pages for AWS Lambda + security)
