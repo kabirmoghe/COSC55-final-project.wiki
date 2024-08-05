@@ -5,5 +5,5 @@ For this project, we will explore the **automation of security functions with La
 For this project, here are some of the relevant AWS services that we'd need to consider/use:
 * AWS Lambda: obviously, we'd use Lambda, specifically to run code that responds to specific events (e.g. changes in data on S3, DynamoDB, particular API calls)
 * AWS Config: we'd explore how Config works in conjunction with Lambda to provide compliance checks and (automatically) remediate resources that don't meet compliance.
-* Amazon GuardDuty: as an important security tool within the AWS environment, GuardDuty would help do things like triggering Lambda functions to provide automated responses to detected threats.
+* Amazon GuardDuty: as an important security tool within the AWS environment, GuardDuty would help do things like trigger Lambda functions to provide automated responses to detected threats.
 ## Relevant Resources/References
