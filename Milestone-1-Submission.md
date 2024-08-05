@@ -1,6 +1,6 @@
 # Milestone 1
 ## Topic of Choice
-For this project, we will explore the automation of security functions with Lambd. In particular, this will likely entail a deep-dive into the way in which we/others can use AWS Lambda to automate security measures like threat detection, compliance checks, etc. Automation comes into play by minimizing the time and effort one may have otherwise needed in order to manually manage security.
+For this project, we will explore the **automation of security functions with Lambda**. In particular, this will likely entail a deep-dive into the way in which we/others can use AWS Lambda to automate security measures like threat detection, compliance checks, etc. Automation comes into play by minimizing the time and effort one may have otherwise needed in order to manually manage security.
 ## Relevant AWS Services
 For this project, here are some of the relevant AWS services that we'd need to consider/use:
 * AWS Lambda: obviously, we'd use Lambda, specifically to run code that responds to specific events (e.g. changes in data on S3, DynamoDB, particular API calls)
