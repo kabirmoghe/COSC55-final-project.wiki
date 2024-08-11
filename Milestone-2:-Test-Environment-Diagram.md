@@ -1,4 +1,4 @@
-Here is our diagram for Milestone 2, specifically our diagram for our proposed test environment, noting that our focus is on credential security:
+Here is our diagram for Milestone 2, specifically our diagram for our proposed test environment, noting that our focus is on credential security and that this has evolved over the past couple weeks:
 
 (Link to diagram file: https://drive.google.com/file/d/1kkwYoEc3mXdzt_6NF2sAy_rugYX_Hx-4/view?usp=sharing)
 
