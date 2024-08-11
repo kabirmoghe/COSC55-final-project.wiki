@@ -1,6 +1,6 @@
-# Plan to Deploy Systems
+# Plan to Deploy Systems (Kabir Moghe and Lorenzo Cuellar)
 
-Here is Lorenzo and my plan for overall deployment, which outlines the step-by-step process for a corresponding cloud computing environment designed to securely store, retrieve, and rotate sensitive information using AWS Lambda and other associated AWS services. The focus of this deployment is to automate the management of database credentials, API keys, and other secrets while ensuring the environment remains secure and scalable.
+Here is our plan for overall deployment (for our project as it stands currently), which outlines the step-by-step process for a corresponding cloud computing environment designed to securely store, retrieve, and rotate sensitive information using AWS Lambda and other associated AWS services. The focus of this deployment is to automate the management of database credentials, API keys, and other secrets while ensuring the environment remains secure and scalable.
 
 ### 1. **Creation of AMI Templates**
    - Hope is to standardize the EC2 instances used in the deployment.
