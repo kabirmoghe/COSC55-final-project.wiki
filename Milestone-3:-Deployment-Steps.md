@@ -4,8 +4,8 @@ At this point, the focus of our project has remained on developing an AWS-based 
 For the purpose of deploying this environment, we began by breaking down our intended pipeline step by step, working backwards from the internal components of the environment a user would seek to access (e.g. the data).
 
 ## VPC
-* Here, we deployed a VPC environment to ultimately house the: 
-1. Data (i.e. RDS and potentially DynamoDB in the future)
+Here, we deployed a VPC environment to ultimately house the
+1. data (i.e. RDS and potentially DynamoDB in the future)
 2. Lambda function that would grab use decryption to access and grab the data
 
 This involved setting up the subnets (public & private) to allow for certain access between the contents of the VPC and external components like EC2.
