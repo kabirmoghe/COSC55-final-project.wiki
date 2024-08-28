@@ -60,7 +60,7 @@ To address the first task, we placed the Lambda function within the same VPC as 
 Then, using the Boto3 client from the AWS SDK, we implemented code to securely retrieve the RDS DB credentials: 
 
 
-[For complete code, see <url for lambda function code>]
+[For complete code, see [lambda_function.py](https://github.com/kabirmoghe/COSC55-final-project/blob/main/lambda_function.py)]
 ```
     ### Retrieving DB credentials
     
@@ -105,7 +105,7 @@ Then, using the Boto3 client from the AWS SDK, we implemented code to securely r
 
 To address the second task of applying a SQL query to the RDS database, we used the 'pymysql' library within Python to connect to the RDS database, apply the query, and output a response. We first implemented code to connect to the client, did some query validation to avoid blatantly incorrect/invalid queries (and hopefully prevent some SQL injection, though this was not the focus of our project), and then actually used the query at hand as follows:
 
-For complete code, see <url for lambda function code>]
+[For complete code, see [lambda_function.py](https://github.com/kabirmoghe/COSC55-final-project/blob/main/lambda_function.py)]
 ```
     ### Connecting to RDS MySQL DB
     
@@ -156,7 +156,7 @@ First, within the instance, we created a Python script that receives a single ar
 
 The script, which contains the API endpoint to trigger the Lambda function discussed earlier, then sends the query via a request to Lambda. From there, Lambda does each step in its own process (retrieving credentials, etc.) and returns the response after applying the query (e.g. the actual data if it was a READ/SELECT query). We allowed for all CRUD processes (as discussed in class) within this solution, allowing users to input INSERT, SELECT, UPDATE, and DELETE queries via their EC2 command prompt.
 
-For complete code, see <url for script code>]
+[For complete code, see [execute_query.py](https://github.com/kabirmoghe/COSC55-final-project/blob/main/execute_query.py)]
 ```
 import requests
 import json
