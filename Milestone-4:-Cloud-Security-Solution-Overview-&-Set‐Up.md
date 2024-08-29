@@ -254,6 +254,3 @@ From the command line, thanks to our configuration of the Lambda code, user quer
 
 ### Takeaways
 All in all, as shown via the above testing, the solution allows for a variety of data manipulation queries via MySQL, with safeguards in place for "bad" input, without the need for hardcoded credentials within the user's environment. This prevents a malicious individual from potentially getting credentials, circumventing the intended pipeline, and getting access to sensitive information within the database.
-
-## References
-Please see <> for our complete list of references, detailed by how they were used/were relevant to our research and implementation.
