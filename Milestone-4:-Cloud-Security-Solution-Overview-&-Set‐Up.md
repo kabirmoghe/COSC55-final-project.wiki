@@ -145,7 +145,7 @@ The penultimate step in configuring the solution, as alluded to above, was creat
 <img width="1212" alt="Screen Shot 2024-08-29 at 5 00 22 PM" src="https://github.com/user-attachments/assets/43b1464f-8762-497a-bed1-3bb362f8da23">
 
 With this in place, we had the following trigger in place, that is an endpoint via which a POST request could be made to Lambda with certain query-related information, after which Lambda would be able to retrieve credentials, apply the query, etc.
-<img width="1319" alt="Screen Shot 2024-08-29 at 4 48 51 PM" src="https://github.com/user-attachments/assets/f1a1c531-efd0-4d48-855b-ff6ec792802a">
+<img width="1319" alt="Screen Shot 2024-08-29 at 4 48 51 PM" src="https://github.com/user-attachments/assets/6e5a488a-67af-4571-9d82-20f7bae6515d">
 
 ### EC2
 Finally, we set up a Linux EC2 instance that would simulate real-world users seeking to access their internal data via secure channels. 
