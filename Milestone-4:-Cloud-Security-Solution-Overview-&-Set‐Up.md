@@ -191,3 +191,17 @@ try:
 except requests.exceptions.RequestException as e:
     print(f"An error occurred: {e}")
 ```
+
+## Timeline & Planning
+1. Week 1
+* The majority of week 1 went into setting up/configuring the VPC/subnets
+* Ran into issues with access, ultimately figured out how to debug with route tables and gateways
+* Referred to a lot of resources on VPCs, RDS, and NAT
+2. Week 2
+* We spent time realizing that RDS was configured incorrectly
+* Realized that we should be configuring instances rather than clusters
+3. Week 3
+* With RDS + KMS + Lambda working, much week went into determining how to set up the trigger and configure Lambda for relatively secure access via EC2/web app
+* Spent some time with Flask but found it not to be worth it for our use case
+* Configured the script to connect via API Gateway and began running tests
+* Added additional safeguards and error testing for queries
